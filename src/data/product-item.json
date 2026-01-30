@@ -1,0 +1,14 @@
+[
+  { "id": "P001", "name": "Espresso", "category": "Drinks", "price": 60 },
+  { "id": "P002", "name": "Americano", "category": "Drinks", "price": 70 },
+  { "id": "P003", "name": "Latte", "category": "Drinks", "price": 90 },
+  { "id": "P004", "name": "Cappuccino", "category": "Drinks", "price": 90 },
+  { "id": "P005", "name": "Mocha", "category": "Drinks", "price": 100 },
+  { "id": "P006", "name": "Green Tea", "category": "Drinks", "price": 80 },
+  { "id": "P007", "name": "Thai Tea", "category": "Drinks", "price": 85 },
+
+  { "id": "P101", "name": "Cheesecake", "category": "Desserts", "price": 120 },
+  { "id": "P102", "name": "Chocolate Cake", "category": "Desserts", "price": 130 },
+  { "id": "P103", "name": "Croissant", "category": "Desserts", "price": 75 },
+  { "id": "P104", "name": "Cookie", "category": "Desserts", "price": 40 }
+]
